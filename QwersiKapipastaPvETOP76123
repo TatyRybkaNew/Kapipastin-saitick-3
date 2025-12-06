@@ -1,0 +1,58 @@
+<html>
+    <body style = "background-color:CadetBlue; text-align:center" >
+       <main style=" background-color:LightSlateGrey">
+        <h1 style="font-size:50px; text-align:center">Покупка видиокарт <br> </h1>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1V0zMZSPT2gqbSX4BPKc2ToKNaTABxJWVrw&s" width="160px" height="160px"/>
+        <p style="font-size:20px"><b><i> Представляем лучшие видеокарты и даже новые.</i></b> Все цены и видеокарты будут указаны ниже.</p>
+        <img src="https://c.dns-shop.ru/thumb/st1/fit/320/250/de9a33d63ff479c219ac813a487b8619/00eda01e9e43441972fb906afb69bd49bb0a2c7c41d21762b5b511ec114ca30a.jpg" height="150px"/>
+        <img src="https://c.dns-shop.ru/thumb/st4/fit/320/250/7147498360f06eb53a4ea9210ebdad24/f2b224433dae61d8c8ac4487f5ba7d23cd22120b72027874ea3d0a33f176af3e.jpg" height="150px"/>
+        <img src="https://c.dns-shop.ru/thumb/st1/fit/320/250/4208c06317944696685f36aa94390a07/265b6bf21a3d442256c341485aa42b1cd8a5f841e6b87cb7b2d4014af5bbeabf.jpg" height="150px"/>
+        <img src="https://c.dns-shop.ru/thumb/st1/fit/320/250/66291cba401f2da004e4894c23310523/8576f456e85397af1ec650e737913ce5a037a90fd223d8769850f6a4f0f34292.jpg" height="150px"/>
+        <table style="font-size:20px;border:1px solid firebrick; border-collapse:collapse; border 1px solid firebrick">
+        <tr style="border:1px solid firebrick">
+            <td>Название</td>
+            <td>Состав</td>
+            <td>Цена</td>
+        </tr>
+        <tr style="border 1px solid firebrick">
+            <td>Видеокарта Palit GeForce RTX 5070 Ti GamingPro-S </td>
+            <td>[NE7507T019T2-GB2031U] [PCIe 5.0, GPU 2295 МГц, 16 ГБ GDDR7, 256 бит, 3 x DisplayPort, HDMI]</td>
+            <td>94 999 ₽
+</td>
+        </tr>
+        <tr style="border:1px solid firebrick">
+            <td>Видеокарта MSI GeForce RTX 3060 </td>
+            <td>VENTUS 2X OC (LHR) [RTX 3060 VENTUS 2X 12G OC] [PCIe 4.0, GPU 1320 МГц, 12 ГБ GDDR6, 192 бит, 3 x DisplayPort, HDMI]</td>
+            <td>32 999 ₽
+</td>
+        </tr>
+        <tr style="border:1px solid firebrick">
+            <td>Видеокарта Palit GeForce RTX 5060 Dual </td>
+            <td>[NE75060019P1-GB2063D] [PCIe 5.0, GPU 2280 МГц, 8 ГБ GDDR7, 128 бит, 3 x DisplayPort, HDMI]</td>
+            <td>33 999 ₽</td>
+        </tr>
+        <tr style="border 1px solid firebrick">
+            <td>Видеокарта MSI GeForce RTX 3050  </td>
+            <td> VENTUS 2X E OC [RTX 3050 VENTUS 2X E 6G OC] [PCIe 4.0, GPU 1042 МГц, 6 ГБ GDDR6, 96 бит, 2 x HDMI, DisplayPort]</td>
+            <td>20 999 ₽
+</td>
+     </tr>
+    </table>
+    </main>
+    <footer style="background-color:LightSlateGrey;color:Black;">
+ <p style="font-size:20px">Мы также покажем вам, где еще можно купить видеокарты.</p>
+ <a href="https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0" style="color:blue">Еще один сайт для покупки видеокарт</a>
+        <p style="font-size:30px">Если возникнут какие-либо проблемы, то можете написать в обратную связь </p>
+    <h1 style="text-align:center; color:Black; background-color:Grey; font-size:50px">Обратная связь</h1>
+   <form>
+    <p><label>ведите имя <input type ="text></label></p>"
+    
+    <p><label>ведите телефон <input type ="tel></label></p>"
+     
+    <p><label><input type = "chekbox">Получить рассылку<input type ="text></label></p>"
+     
+    <input type = "chekbox" value= "Отправить">
+    </form>
+    </footer>
+</body>
+</html>
